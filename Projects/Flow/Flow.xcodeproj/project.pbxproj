@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E963A8BB82FF616CABA3173 /* Builder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 253E423C9084B3C0124B9486 /* Builder.swift */; };
+		1A67BD83D1912A66516167AD /* RootRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 051BB4B7112588A4D0B69951 /* RootRouter.swift */; };
+		21270E514F2896734DC42559 /* SplashRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E1371C2217E41715B9F492D /* SplashRouter.swift */; };
+		29E5200F42DDBFEA24298E9A /* MainInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF77BAFA2C20EE8E5B6C182 /* MainInteractor.swift */; };
+		2A7B55E6D7FCD168D590E52D /* TuistBundle+Flow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA764A07C23F9011C652DBE /* TuistBundle+Flow.swift */; };
+		2CC9A4002B09C05633EE6658 /* SnapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88D3BF08F7E259227A10203C /* SnapKit.framework */; };
+		4CBED9A7909574FF49297AF6 /* Kingfisher.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 877B36499F6096A79FC85190 /* Kingfisher.framework */; };
+		4ED859B820C10DFFDA5E75E7 /* RootComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC733F0762F613F84A2D2759 /* RootComponent.swift */; };
+		5014EBDE7A3D39276A0A206C /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7B508FB80734EB872E193F0 /* MainViewController.swift */; };
+		5317141E9AF351AACF95EA8C /* SplashComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CE56714768C0B2183D57074 /* SplashComponent.swift */; };
+		5B829F14326E7B9B07CB9876 /* BaseViewControllable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10E031DCB935E06A8D030C11 /* BaseViewControllable.swift */; };
+		6554ECFDBB5E8F9FC0EA7C61 /* MainBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A334D8F5B8AF534955471638 /* MainBuilder.swift */; };
+		6DF330358AE0210CBBE6EB3C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 94AAACBD37153B602F40708C /* Assets.xcassets */; };
+		7AFFBFEA03F6CC62CE1B22E3 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C0FCFFB8CC764FD217FBDD9 /* LoginViewController.swift */; };
+		7C77091A9585C53C6530FB15 /* LoginInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B09EDACCC9C585741C2EEFE1 /* LoginInteractor.swift */; };
+		7CC65CEB9EF061E10126AE0F /* LoginBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F45FF8DBD37A6EBE0F84B5FC /* LoginBuilder.swift */; };
+		80AFE584050A40246160D53A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DFC5A857AD274344D49734C /* ViewController.swift */; };
+		9A36275049E57DE350342905 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE89FE4B78ED222343E1C3C1 /* SplashViewController.swift */; };
+		9ECC603377661A5CECA8C99E /* MainComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14CEAC412BF56E8C29A2FACE /* MainComponent.swift */; };
+		B749BE0845861B76A8D28762 /* TuistAssets+Flow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96F8818F2E8A1DFAC76A716 /* TuistAssets+Flow.swift */; };
+		C02401E2C77BD3DFC1DE5641 /* LoginRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B410A151FAD81636FBD7808 /* LoginRouter.swift */; };
+		CB615C82FD7C31A92AE09916 /* Interactor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F800C4CD118B86DAB4DA7AB3 /* Interactor.swift */; };
+		CCADCE15DB41C06BA056D138 /* RootViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D08A0F2FCC4176DBB6C9F26C /* RootViewController.swift */; };
+		D2D73068A837682906BA1BC1 /* SplashInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA24A9A957CB5A385A025A0E /* SplashInteractor.swift */; };
+		E0DFA2638A78CF07968F0A47 /* RootInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF6FB0D1D9E70963D1A5607 /* RootInteractor.swift */; };
+		E23ABEE6FC1DE01239A62282 /* RootBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30768BDACD56D2F0498F393F /* RootBuilder.swift */; };
+		E8F83A1A47B115E4B62A16E8 /* Domain.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 588B7DC27545055FF920925D /* Domain.framework */; };
+		ED8BA82C16DDB3B215354EA1 /* LoginComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC4D7EA73F6C9141D11244DE /* LoginComponent.swift */; };
+		F0D364881CF6EA06A81DAC36 /* MainRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0787CA680893F75ED59424C4 /* MainRouter.swift */; };
+		F917FDA3124541EEAB290019 /* SplashBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D419E24515C9A52F12DFBD9 /* SplashBuilder.swift */; };
+		FA24F91B97BE3B7A07A64685 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6999D00F6F71784B31D189F /* Router.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2869AAEEC22CCC0870FEA2E0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		051BB4B7112588A4D0B69951 /* RootRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootRouter.swift; sourceTree = "<group>"; };
+		0787CA680893F75ED59424C4 /* MainRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainRouter.swift; sourceTree = "<group>"; };
+		0C0FCFFB8CC764FD217FBDD9 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		10E031DCB935E06A8D030C11 /* BaseViewControllable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewControllable.swift; sourceTree = "<group>"; };
+		14CEAC412BF56E8C29A2FACE /* MainComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainComponent.swift; sourceTree = "<group>"; };
+		253E423C9084B3C0124B9486 /* Builder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Builder.swift; sourceTree = "<group>"; };
+		2EA764A07C23F9011C652DBE /* TuistBundle+Flow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+Flow.swift"; sourceTree = "<group>"; };
+		30768BDACD56D2F0498F393F /* RootBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootBuilder.swift; sourceTree = "<group>"; };
+		3B6C1A7744E852A054B0C807 /* Flow-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Flow-Info.plist"; sourceTree = "<group>"; };
+		3D419E24515C9A52F12DFBD9 /* SplashBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashBuilder.swift; sourceTree = "<group>"; };
+		588B7DC27545055FF920925D /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DF77BAFA2C20EE8E5B6C182 /* MainInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainInteractor.swift; sourceTree = "<group>"; };
+		7DFC5A857AD274344D49734C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		877B36499F6096A79FC85190 /* Kingfisher.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Kingfisher.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		88D3BF08F7E259227A10203C /* SnapKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SnapKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8CE56714768C0B2183D57074 /* SplashComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashComponent.swift; sourceTree = "<group>"; };
+		94AAACBD37153B602F40708C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9B410A151FAD81636FBD7808 /* LoginRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginRouter.swift; sourceTree = "<group>"; };
+		9E1371C2217E41715B9F492D /* SplashRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashRouter.swift; sourceTree = "<group>"; };
+		A334D8F5B8AF534955471638 /* MainBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainBuilder.swift; sourceTree = "<group>"; };
+		A6999D00F6F71784B31D189F /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
+		B09EDACCC9C585741C2EEFE1 /* LoginInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginInteractor.swift; sourceTree = "<group>"; };
+		B96F8818F2E8A1DFAC76A716 /* TuistAssets+Flow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistAssets+Flow.swift"; sourceTree = "<group>"; };
+		CA24A9A957CB5A385A025A0E /* SplashInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashInteractor.swift; sourceTree = "<group>"; };
+		D08A0F2FCC4176DBB6C9F26C /* RootViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootViewController.swift; sourceTree = "<group>"; };
+		D7B508FB80734EB872E193F0 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		EBD510EC8C6F8EB90355A0AF /* Flow.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Flow.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC4D7EA73F6C9141D11244DE /* LoginComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginComponent.swift; sourceTree = "<group>"; };
+		F45FF8DBD37A6EBE0F84B5FC /* LoginBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginBuilder.swift; sourceTree = "<group>"; };
+		F800C4CD118B86DAB4DA7AB3 /* Interactor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Interactor.swift; sourceTree = "<group>"; };
+		FAF6FB0D1D9E70963D1A5607 /* RootInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootInteractor.swift; sourceTree = "<group>"; };
+		FC733F0762F613F84A2D2759 /* RootComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootComponent.swift; sourceTree = "<group>"; };
+		FE89FE4B78ED222343E1C3C1 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D550D867A6727211198D1D25 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8F83A1A47B115E4B62A16E8 /* Domain.framework in Frameworks */,
+				4CBED9A7909574FF49297AF6 /* Kingfisher.framework in Frameworks */,
+				2CC9A4002B09C05633EE6658 /* SnapKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		12E09804F282BABC47EBF4CF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				588B7DC27545055FF920925D /* Domain.framework */,
+				EBD510EC8C6F8EB90355A0AF /* Flow.framework */,
+				877B36499F6096A79FC85190 /* Kingfisher.framework */,
+				88D3BF08F7E259227A10203C /* SnapKit.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2079B6D743BFD7628A4FF582 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B96F8818F2E8A1DFAC76A716 /* TuistAssets+Flow.swift */,
+				2EA764A07C23F9011C652DBE /* TuistBundle+Flow.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		319E11FC3E869301A99AE390 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A334D8F5B8AF534955471638 /* MainBuilder.swift */,
+				14CEAC412BF56E8C29A2FACE /* MainComponent.swift */,
+				7DF77BAFA2C20EE8E5B6C182 /* MainInteractor.swift */,
+				0787CA680893F75ED59424C4 /* MainRouter.swift */,
+				D7B508FB80734EB872E193F0 /* MainViewController.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		603BE3CE353CB9A9668CA1D1 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				B94BE1C0A5346BA54D9A269B /* InfoPlists */,
+				2079B6D743BFD7628A4FF582 /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		6F927F910448B7142D66F7E3 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				F45FF8DBD37A6EBE0F84B5FC /* LoginBuilder.swift */,
+				EC4D7EA73F6C9141D11244DE /* LoginComponent.swift */,
+				B09EDACCC9C585741C2EEFE1 /* LoginInteractor.swift */,
+				9B410A151FAD81636FBD7808 /* LoginRouter.swift */,
+				0C0FCFFB8CC764FD217FBDD9 /* LoginViewController.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		768BF9BFA3BD14C0C65C5FC6 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				3D419E24515C9A52F12DFBD9 /* SplashBuilder.swift */,
+				8CE56714768C0B2183D57074 /* SplashComponent.swift */,
+				CA24A9A957CB5A385A025A0E /* SplashInteractor.swift */,
+				9E1371C2217E41715B9F492D /* SplashRouter.swift */,
+				FE89FE4B78ED222343E1C3C1 /* SplashViewController.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		7A872933F54F40D2B75EC6DA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A09FCDFF801B380E0F109C2C /* Base */,
+				6F927F910448B7142D66F7E3 /* Login */,
+				319E11FC3E869301A99AE390 /* Main */,
+				F7BA879C346E39416B8E50F9 /* Root */,
+				768BF9BFA3BD14C0C65C5FC6 /* Splash */,
+				253E423C9084B3C0124B9486 /* Builder.swift */,
+				F800C4CD118B86DAB4DA7AB3 /* Interactor.swift */,
+				A6999D00F6F71784B31D189F /* Router.swift */,
+				7DFC5A857AD274344D49734C /* ViewController.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A09FCDFF801B380E0F109C2C /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				10E031DCB935E06A8D030C11 /* BaseViewControllable.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		B4FA9D2337FB156F27ED635C /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				603BE3CE353CB9A9668CA1D1 /* Derived */,
+				DD5A4313618E6A5B40F20104 /* Resources */,
+				7A872933F54F40D2B75EC6DA /* Sources */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		B94BE1C0A5346BA54D9A269B /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				3B6C1A7744E852A054B0C807 /* Flow-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		C3DBD8A85E3100385348A5C6 = {
+			isa = PBXGroup;
+			children = (
+				B4FA9D2337FB156F27ED635C /* Project */,
+				12E09804F282BABC47EBF4CF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD5A4313618E6A5B40F20104 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				94AAACBD37153B602F40708C /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F7BA879C346E39416B8E50F9 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				30768BDACD56D2F0498F393F /* RootBuilder.swift */,
+				FC733F0762F613F84A2D2759 /* RootComponent.swift */,
+				FAF6FB0D1D9E70963D1A5607 /* RootInteractor.swift */,
+				051BB4B7112588A4D0B69951 /* RootRouter.swift */,
+				D08A0F2FCC4176DBB6C9F26C /* RootViewController.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		582133B0091E7B797566D191 /* Flow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F165293D3D2505CD12EC70BE /* Build configuration list for PBXNativeTarget "Flow" */;
+			buildPhases = (
+				C9B4FCAA10698511C325F843 /* Sources */,
+				AAB40E0566E3A1BD1DA0A57E /* Resources */,
+				D550D867A6727211198D1D25 /* Frameworks */,
+				2869AAEEC22CCC0870FEA2E0 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Flow;
+			packageProductDependencies = (
+			);
+			productName = Flow;
+			productReference = EBD510EC8C6F8EB90355A0AF /* Flow.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2AA6D7BA5D8BD56A395381D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				ORGANIZATIONNAME = sanghyeon;
+			};
+			buildConfigurationList = CB4A80344CE12B2568C1E711 /* Build configuration list for PBXProject "Flow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C3DBD8A85E3100385348A5C6;
+			productRefGroup = 12E09804F282BABC47EBF4CF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				582133B0091E7B797566D191 /* Flow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAB40E0566E3A1BD1DA0A57E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DF330358AE0210CBBE6EB3C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C9B4FCAA10698511C325F843 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B749BE0845861B76A8D28762 /* TuistAssets+Flow.swift in Sources */,
+				2A7B55E6D7FCD168D590E52D /* TuistBundle+Flow.swift in Sources */,
+				5B829F14326E7B9B07CB9876 /* BaseViewControllable.swift in Sources */,
+				0E963A8BB82FF616CABA3173 /* Builder.swift in Sources */,
+				CB615C82FD7C31A92AE09916 /* Interactor.swift in Sources */,
+				7CC65CEB9EF061E10126AE0F /* LoginBuilder.swift in Sources */,
+				ED8BA82C16DDB3B215354EA1 /* LoginComponent.swift in Sources */,
+				7C77091A9585C53C6530FB15 /* LoginInteractor.swift in Sources */,
+				C02401E2C77BD3DFC1DE5641 /* LoginRouter.swift in Sources */,
+				7AFFBFEA03F6CC62CE1B22E3 /* LoginViewController.swift in Sources */,
+				6554ECFDBB5E8F9FC0EA7C61 /* MainBuilder.swift in Sources */,
+				9ECC603377661A5CECA8C99E /* MainComponent.swift in Sources */,
+				29E5200F42DDBFEA24298E9A /* MainInteractor.swift in Sources */,
+				F0D364881CF6EA06A81DAC36 /* MainRouter.swift in Sources */,
+				5014EBDE7A3D39276A0A206C /* MainViewController.swift in Sources */,
+				E23ABEE6FC1DE01239A62282 /* RootBuilder.swift in Sources */,
+				4ED859B820C10DFFDA5E75E7 /* RootComponent.swift in Sources */,
+				E0DFA2638A78CF07968F0A47 /* RootInteractor.swift in Sources */,
+				1A67BD83D1912A66516167AD /* RootRouter.swift in Sources */,
+				CCADCE15DB41C06BA056D138 /* RootViewController.swift in Sources */,
+				FA24F91B97BE3B7A07A64685 /* Router.swift in Sources */,
+				F917FDA3124541EEAB290019 /* SplashBuilder.swift in Sources */,
+				5317141E9AF351AACF95EA8C /* SplashComponent.swift in Sources */,
+				D2D73068A837682906BA1BC1 /* SplashInteractor.swift in Sources */,
+				21270E514F2896734DC42559 /* SplashRouter.swift in Sources */,
+				9A36275049E57DE350342905 /* SplashViewController.swift in Sources */,
+				80AFE584050A40246160D53A /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		07140BEDC3E7E9D7AE1D5F1A /* prod */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = prod;
+		};
+		0C76833166F85217F2E7C121 /* dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = dev;
+		};
+		502A7E7BFF859F2AD4E026FA /* dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/RxSwift/Sources/RxCocoaRuntime/include",
+				);
+				INFOPLIST_FILE = "Derived/InfoPlists/Flow-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
+				);
+				OTHER_SWIFT_FLAGS = (
+					"$(inherited)",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanghyeon.ribs.Flow;
+				PRODUCT_NAME = Flow;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = dev;
+		};
+		62C6BDAB11169215C9B4F283 /* prod */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/RxSwift/Sources/RxCocoaRuntime/include",
+				);
+				INFOPLIST_FILE = "Derived/InfoPlists/Flow-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
+				);
+				OTHER_SWIFT_FLAGS = (
+					"$(inherited)",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanghyeon.ribs.Flow;
+				PRODUCT_NAME = Flow;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = prod;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CB4A80344CE12B2568C1E711 /* Build configuration list for PBXProject "Flow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C76833166F85217F2E7C121 /* dev */,
+				07140BEDC3E7E9D7AE1D5F1A /* prod */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = prod;
+		};
+		F165293D3D2505CD12EC70BE /* Build configuration list for PBXNativeTarget "Flow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				502A7E7BFF859F2AD4E026FA /* dev */,
+				62C6BDAB11169215C9B4F283 /* prod */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = prod;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2AA6D7BA5D8BD56A395381D5 /* Project object */;
+}
