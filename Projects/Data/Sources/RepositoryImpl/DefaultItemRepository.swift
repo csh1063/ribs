@@ -1,5 +1,5 @@
 //
-//  ItemRepositoryImpl.swift
+//  DefaultItemRepository.swift
 //  Data
 //
 //  Created by sanghyeon on 10/15/25.
@@ -10,7 +10,7 @@
 import RxSwift
 import Domain
 
-public final class ItemRepositoryImpl: ItemRepository {
+public final class DefaultItemRepository: ItemRepository {
     private let apiService: APIServiceProtocol
 
     public init(apiService: APIServiceProtocol) {

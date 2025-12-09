@@ -8,14 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		032E4B53C9EDED3BCB584019 /* Domain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F491B7F514684708DC6E0D4 /* Domain.swift */; };
-		3D9D989BF1DA2384AA219E7A /* ItemUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A42E249058747202503F8ED4 /* ItemUseCase.swift */; };
-		496D814BB1A69CDCF7CDAA10 /* UserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC9CD964CA801CC4C2211CD1 /* UserRepository.swift */; };
-		87379116CB570991E24D84BE /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81EB62488863458AB85E3297 /* User.swift */; };
-		A89A35CF8DF71391B413618E /* ItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A23C17A36D40F84C30101FBE /* ItemRepository.swift */; };
+		1926BA582EE6CD62006441A4 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA572EE6CD62006441A4 /* User.swift */; };
+		1926BA592EE6CD62006441A4 /* Base.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA542EE6CD62006441A4 /* Base.swift */; };
+		1926BA5A2EE6CD62006441A4 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA562EE6CD62006441A4 /* Post.swift */; };
+		1926BA5B2EE6CD62006441A4 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA552EE6CD62006441A4 /* NetworkError.swift */; };
+		1926BA5F2EE6CD74006441A4 /* PostRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA5C2EE6CD74006441A4 /* PostRepository.swift */; };
+		1926BA602EE6CD74006441A4 /* UserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA5E2EE6CD74006441A4 /* UserRepository.swift */; };
+		1926BA612EE6CD74006441A4 /* SplashRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA5D2EE6CD74006441A4 /* SplashRepository.swift */; };
+		1926BA652EE6CD7E006441A4 /* PostUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA622EE6CD7E006441A4 /* PostUseCase.swift */; };
+		1926BA662EE6CD7E006441A4 /* SplashUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA632EE6CD7E006441A4 /* SplashUseCase.swift */; };
+		1926BA672EE6CD7E006441A4 /* UserUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BA642EE6CD7E006441A4 /* UserUseCase.swift */; };
 		DA3ED76069D3E2B39FB501C5 /* RIBs.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 709C56314D945503CA24C1D6 /* RIBs.framework */; };
-		F56CE669580180D18EE38591 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8398BFF17ADA22D7FFAC3B50 /* Item.swift */; };
 		F7DAA7765CDB1E4E12C5E2C4 /* RxCocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4EC30163EB5988BE1BA1A4C1 /* RxCocoa.framework */; };
-		FAD778E6DCA72B194D63309E /* UserUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B51E6C48C576FB69BD9EDE /* UserUseCase.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -32,16 +36,20 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		1926BA542EE6CD62006441A4 /* Base.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Base.swift; sourceTree = "<group>"; };
+		1926BA552EE6CD62006441A4 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		1926BA562EE6CD62006441A4 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		1926BA572EE6CD62006441A4 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		1926BA5C2EE6CD74006441A4 /* PostRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostRepository.swift; sourceTree = "<group>"; };
+		1926BA5D2EE6CD74006441A4 /* SplashRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashRepository.swift; sourceTree = "<group>"; };
+		1926BA5E2EE6CD74006441A4 /* UserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepository.swift; sourceTree = "<group>"; };
+		1926BA622EE6CD7E006441A4 /* PostUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostUseCase.swift; sourceTree = "<group>"; };
+		1926BA632EE6CD7E006441A4 /* SplashUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashUseCase.swift; sourceTree = "<group>"; };
+		1926BA642EE6CD7E006441A4 /* UserUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserUseCase.swift; sourceTree = "<group>"; };
 		4EC30163EB5988BE1BA1A4C1 /* RxCocoa.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = RxCocoa.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		709C56314D945503CA24C1D6 /* RIBs.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = RIBs.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		81EB62488863458AB85E3297 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
-		8398BFF17ADA22D7FFAC3B50 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
 		9F491B7F514684708DC6E0D4 /* Domain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain.swift; sourceTree = "<group>"; };
-		A23C17A36D40F84C30101FBE /* ItemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRepository.swift; sourceTree = "<group>"; };
-		A42E249058747202503F8ED4 /* ItemUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemUseCase.swift; sourceTree = "<group>"; };
-		B7B51E6C48C576FB69BD9EDE /* UserUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserUseCase.swift; sourceTree = "<group>"; };
 		BD15A37E85BAE3A36B2CE72C /* Domain-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Domain-Info.plist"; sourceTree = "<group>"; };
-		DC9CD964CA801CC4C2211CD1 /* UserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepository.swift; sourceTree = "<group>"; };
 		FD49F277B86481D3D105FAC8 /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -61,8 +69,9 @@
 		0312E8562ED7D7FDA7627F90 /* UseCases */ = {
 			isa = PBXGroup;
 			children = (
-				A42E249058747202503F8ED4 /* ItemUseCase.swift */,
-				B7B51E6C48C576FB69BD9EDE /* UserUseCase.swift */,
+				1926BA622EE6CD7E006441A4 /* PostUseCase.swift */,
+				1926BA632EE6CD7E006441A4 /* SplashUseCase.swift */,
+				1926BA642EE6CD7E006441A4 /* UserUseCase.swift */,
 			);
 			path = UseCases;
 			sourceTree = "<group>";
@@ -116,8 +125,10 @@
 		94B1D311211D6A02459E7B53 /* Entities */ = {
 			isa = PBXGroup;
 			children = (
-				8398BFF17ADA22D7FFAC3B50 /* Item.swift */,
-				81EB62488863458AB85E3297 /* User.swift */,
+				1926BA542EE6CD62006441A4 /* Base.swift */,
+				1926BA552EE6CD62006441A4 /* NetworkError.swift */,
+				1926BA562EE6CD62006441A4 /* Post.swift */,
+				1926BA572EE6CD62006441A4 /* User.swift */,
 			);
 			path = Entities;
 			sourceTree = "<group>";
@@ -133,8 +144,9 @@
 		F315CDF82726616F9DDF02D2 /* Interfaces */ = {
 			isa = PBXGroup;
 			children = (
-				A23C17A36D40F84C30101FBE /* ItemRepository.swift */,
-				DC9CD964CA801CC4C2211CD1 /* UserRepository.swift */,
+				1926BA5C2EE6CD74006441A4 /* PostRepository.swift */,
+				1926BA5D2EE6CD74006441A4 /* SplashRepository.swift */,
+				1926BA5E2EE6CD74006441A4 /* UserRepository.swift */,
 			);
 			path = Interfaces;
 			sourceTree = "<group>";
@@ -204,13 +216,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1926BA582EE6CD62006441A4 /* User.swift in Sources */,
+				1926BA652EE6CD7E006441A4 /* PostUseCase.swift in Sources */,
+				1926BA662EE6CD7E006441A4 /* SplashUseCase.swift in Sources */,
+				1926BA672EE6CD7E006441A4 /* UserUseCase.swift in Sources */,
+				1926BA592EE6CD62006441A4 /* Base.swift in Sources */,
+				1926BA5A2EE6CD62006441A4 /* Post.swift in Sources */,
+				1926BA5B2EE6CD62006441A4 /* NetworkError.swift in Sources */,
 				032E4B53C9EDED3BCB584019 /* Domain.swift in Sources */,
-				F56CE669580180D18EE38591 /* Item.swift in Sources */,
-				87379116CB570991E24D84BE /* User.swift in Sources */,
-				A89A35CF8DF71391B413618E /* ItemRepository.swift in Sources */,
-				496D814BB1A69CDCF7CDAA10 /* UserRepository.swift in Sources */,
-				3D9D989BF1DA2384AA219E7A /* ItemUseCase.swift in Sources */,
-				FAD778E6DCA72B194D63309E /* UserUseCase.swift in Sources */,
+				1926BA5F2EE6CD74006441A4 /* PostRepository.swift in Sources */,
+				1926BA602EE6CD74006441A4 /* UserRepository.swift in Sources */,
+				1926BA612EE6CD74006441A4 /* SplashRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

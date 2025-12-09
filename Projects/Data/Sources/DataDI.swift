@@ -17,10 +17,10 @@ public final class DataDI {
     }
 
     public func makeUserRepository() -> UserRepository {
-        UserRepositoryImpl(apiService: apiService)
+        DefaultUserRepository(apiService: apiService)
     }
 
     public func makeItemRepository() -> ItemRepository {
-        ItemRepositoryImpl(apiService: apiService)
+        DefaultItemRepository(apiService: apiService)
     }
 }

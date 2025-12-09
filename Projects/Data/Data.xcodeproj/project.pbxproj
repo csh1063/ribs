@@ -3,23 +3,24 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 55;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		01309DA478AC22159D054601 /* Moya.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E38D43CEE696BFEF020903BE /* Moya.framework */; };
-		0C70F35C0AAE3FAA18BB80C9 /* UserRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DD1CC22D5EB1E7A577589D0 /* UserRepositoryImpl.swift */; };
 		1F3356C5F28FA52BA090653D /* DataDI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8298B886FD574FDE9C3C214B /* DataDI.swift */; };
 		2231422EA5A9661913C4B809 /* ItemMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0E0F7B6C7FF39816D643423 /* ItemMapper.swift */; };
 		33213EF0A66DE38EBCE3CE55 /* APITarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C35E4282057B973D6103CB /* APITarget.swift */; };
+		4ECBE031967C5F30F5DE1784 /* DefaultItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B53C9B0B8C112B3DBCD346B /* DefaultItemRepository.swift */; };
 		5411EB176252E298E4E3D518 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A390B3A15ED90D5E4C77202 /* NetworkError.swift */; };
 		73E2CFE7B15DA84447EEB8D8 /* Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D92AA65F88824A7589C1FF /* Data.swift */; };
-		78C11E2DB2145E74E9BBC5DA /* ItemRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4840FE60E3E4A1CAEB2DB1 /* ItemRepositoryImpl.swift */; };
 		87881594D283B899691E07B3 /* ItemDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84DBC86C6ECC4BBDCEB7E2F /* ItemDTO.swift */; };
 		901ACA7B98089AB702ADA830 /* Domain.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06FAA1459D11CCE724C34195 /* Domain.framework */; };
 		B2F8FBFA915F696CCCA4152A /* Alamofire.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3B0D3D8C7049B6856791C1D /* Alamofire.framework */; };
+		BD8ACF62779674C17C90AAB4 /* DefaultUserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DAB1473CE2B6381EF43392C /* DefaultUserRepository.swift */; };
 		CB61B8FBA908BBD9FC9801F3 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859EE84D2E856C2E07DE4D0E /* APIService.swift */; };
 		CC410B971C9B42BE006D82D2 /* UserMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8248820172EB96551928023C /* UserMapper.swift */; };
+		E7BE64495BA28717D4B71BC1 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A5072924214172E5D91050 /* SessionManager.swift */; };
 		F94A245293316813B9043311 /* UserDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */; };
 /* End PBXBuildFile section */
 
@@ -41,23 +42,20 @@
 		06FAA1459D11CCE724C34195 /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
 		4E75197C294DE74F5162FAA7 /* Data.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Data.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		5DD1CC22D5EB1E7A577589D0 /* UserRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepositoryImpl.swift; sourceTree = "<group>"; };
+		5B53C9B0B8C112B3DBCD346B /* DefaultItemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultItemRepository.swift; sourceTree = "<group>"; };
 		6A390B3A15ED90D5E4C77202 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
 		73C35E4282057B973D6103CB /* APITarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APITarget.swift; sourceTree = "<group>"; };
+		7DAB1473CE2B6381EF43392C /* DefaultUserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultUserRepository.swift; sourceTree = "<group>"; };
 		8248820172EB96551928023C /* UserMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserMapper.swift; sourceTree = "<group>"; };
 		8298B886FD574FDE9C3C214B /* DataDI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataDI.swift; sourceTree = "<group>"; };
 		859EE84D2E856C2E07DE4D0E /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
 		A3B0D3D8C7049B6856791C1D /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A84DBC86C6ECC4BBDCEB7E2F /* ItemDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDTO.swift; sourceTree = "<group>"; };
+		A8A5072924214172E5D91050 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
 		B0E0F7B6C7FF39816D643423 /* ItemMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemMapper.swift; sourceTree = "<group>"; };
 		D6D92AA65F88824A7589C1FF /* Data.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data.swift; sourceTree = "<group>"; };
 		E38D43CEE696BFEF020903BE /* Moya.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Moya.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		ED4840FE60E3E4A1CAEB2DB1 /* ItemRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRepositoryImpl.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		1971C4132EB8A43F002E256A /* Auth */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Auth; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		818FC900AD146A9A336966D5 /* Frameworks */ = {
@@ -82,6 +80,14 @@
 				E38D43CEE696BFEF020903BE /* Moya.framework */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		25CD373F233BA412817E2DBA /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				A8A5072924214172E5D91050 /* SessionManager.swift */,
+			);
+			path = Auth;
 			sourceTree = "<group>";
 		};
 		427A51FE78DA24F2EE468914 /* Mappers */ = {
@@ -113,8 +119,8 @@
 		A3A50A401B1B2DF7DE65AFFA /* RepositoryImpl */ = {
 			isa = PBXGroup;
 			children = (
-				ED4840FE60E3E4A1CAEB2DB1 /* ItemRepositoryImpl.swift */,
-				5DD1CC22D5EB1E7A577589D0 /* UserRepositoryImpl.swift */,
+				5B53C9B0B8C112B3DBCD346B /* DefaultItemRepository.swift */,
+				7DAB1473CE2B6381EF43392C /* DefaultUserRepository.swift */,
 			);
 			path = RepositoryImpl;
 			sourceTree = "<group>";
@@ -148,7 +154,7 @@
 		C590795A2658F92D49B27E8D /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				1971C4132EB8A43F002E256A /* Auth */,
+				25CD373F233BA412817E2DBA /* Auth */,
 				647255CD65221C9CD4A43DED /* DTO */,
 				427A51FE78DA24F2EE468914 /* Mappers */,
 				A46DA33BCE1E2288153B2AC3 /* Network */,
@@ -183,9 +189,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				1971C4132EB8A43F002E256A /* Auth */,
 			);
 			name = Data;
 			packageProductDependencies = (
@@ -236,6 +239,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E7BE64495BA28717D4B71BC1 /* SessionManager.swift in Sources */,
 				87881594D283B899691E07B3 /* ItemDTO.swift in Sources */,
 				F94A245293316813B9043311 /* UserDTO.swift in Sources */,
 				73E2CFE7B15DA84447EEB8D8 /* Data.swift in Sources */,
@@ -245,8 +249,8 @@
 				CB61B8FBA908BBD9FC9801F3 /* APIService.swift in Sources */,
 				33213EF0A66DE38EBCE3CE55 /* APITarget.swift in Sources */,
 				5411EB176252E298E4E3D518 /* NetworkError.swift in Sources */,
-				78C11E2DB2145E74E9BBC5DA /* ItemRepositoryImpl.swift in Sources */,
-				0C70F35C0AAE3FAA18BB80C9 /* UserRepositoryImpl.swift in Sources */,
+				4ECBE031967C5F30F5DE1784 /* DefaultItemRepository.swift in Sources */,
+				BD8ACF62779674C17C90AAB4 /* DefaultUserRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -278,7 +282,11 @@
 					"$(inherited)",
 					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
 				);
-				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap";
+				OTHER_SWIFT_FLAGS = (
+					"$(inherited)",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.sanghyeon.ribs.Data;
 				PRODUCT_NAME = Data;
 				SDKROOT = iphoneos;
@@ -286,7 +294,10 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
 				SWIFT_COMPILATION_MODE = singlefile;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -374,7 +385,11 @@
 					"$(inherited)",
 					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
 				);
-				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap";
+				OTHER_SWIFT_FLAGS = (
+					"$(inherited)",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.sanghyeon.ribs.Data;
 				PRODUCT_NAME = Data;
 				SDKROOT = iphoneos;

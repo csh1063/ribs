@@ -23,7 +23,7 @@ final class AppComponent: RootDependency {
     
     // 초기화 시점에서 실제 구현체 생성
     init() {
-        self.userRepository = UserRepositoryImpl(apiService: service)
-        self.itemRepository = ItemRepositoryImpl(apiService: service)
+        self.userRepository = DefaultUserRepository(apiService: service)
+        self.itemRepository = DefaultItemRepository(apiService: service)
     }
 }

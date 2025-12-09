@@ -1,5 +1,5 @@
 //
-//  UserRepositoryImpl.swift
+//  DefaultUserRepository.swift
 //  Data
 //
 //  Created by sanghyeon on 10/15/25.
@@ -9,7 +9,7 @@
 import RxSwift
 import Domain
 
-public final class UserRepositoryImpl: UserRepository {
+public final class DefaultUserRepository: UserRepository {
     private let apiService: APIServiceProtocol
 
     public init(apiService: APIServiceProtocol) {
