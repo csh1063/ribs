@@ -23,4 +23,3 @@ public final class DefaultPostUseCase: PostUseCase {
         repository.fetchItems(query: query, page: page)
     }
 }
-Refactoring
