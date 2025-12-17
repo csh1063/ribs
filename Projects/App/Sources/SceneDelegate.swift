@@ -1,11 +1,16 @@
 import UIKit
 import Flow
+import Data
 import RIBs
+import Foundation
+import RxSwift
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
     var rootRouter: LaunchRouting?
+    
+    let disposeBag = DisposeBag()
 
     func scene(
         _ scene: UIScene,
@@ -23,13 +28,17 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let appComponent = AppComponent() // domain repository 포함
         let rootBuilder = RootBuilder(dependency: appComponent)
         let rootRouter = rootBuilder.build()
+        
+        appComponent.tokenRefresher.forceLogout
+            .observe(on: MainScheduler.instance)
+            .subscribe(onNext: {
+                SessionManager.shared.clear()
+                (rootRouter as? RootRouter)?.routeToSplash()
+            })
+            .disposed(by: disposeBag)
+        
         self.rootRouter = rootRouter
 
-        // RootViewController attach
-//        window.rootViewController = UINavigationController(rootViewController: rootRouter.viewControllable.uiviewController)
-//        window.makeKeyAndVisible()
-
-        // Splash attach
         rootRouter.launch(from: window)
     }
 

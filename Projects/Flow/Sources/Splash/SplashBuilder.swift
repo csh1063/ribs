@@ -13,7 +13,7 @@ final class SplashBuilder: Builder<SplashDependency>, SplashBuildable {
     func build(withListener listener: SplashListener) -> SplashRouting {
         let component = SplashComponent(dependency: dependency)
         let viewController = SplashViewController()
-        let interactor = SplashInteractor(presenter: viewController, authUserUseCase: component.authUserUseCase)
+        let interactor = SplashInteractor(presenter: viewController, useCase: component.splashUseCase)
         interactor.listener = listener
         return SplashRouter(interactor: interactor, viewController: viewController)
     }

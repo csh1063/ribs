@@ -3,25 +3,47 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		01309DA478AC22159D054601 /* Moya.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E38D43CEE696BFEF020903BE /* Moya.framework */; };
-		1F3356C5F28FA52BA090653D /* DataDI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8298B886FD574FDE9C3C214B /* DataDI.swift */; };
-		2231422EA5A9661913C4B809 /* ItemMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0E0F7B6C7FF39816D643423 /* ItemMapper.swift */; };
-		33213EF0A66DE38EBCE3CE55 /* APITarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C35E4282057B973D6103CB /* APITarget.swift */; };
-		4ECBE031967C5F30F5DE1784 /* DefaultItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B53C9B0B8C112B3DBCD346B /* DefaultItemRepository.swift */; };
-		5411EB176252E298E4E3D518 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A390B3A15ED90D5E4C77202 /* NetworkError.swift */; };
+		1926BAC62EE81CA1006441A4 /* UserDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB32EE81CA1006441A4 /* UserDTO.swift */; };
+		1926BAC72EE81CA1006441A4 /* UserAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAAA2EE81CA1006441A4 /* UserAPI.swift */; };
+		1926BAC82EE81CA1006441A4 /* TokenRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAC02EE81CA1006441A4 /* TokenRepository.swift */; };
+		1926BAC92EE81CA1006441A4 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAAE2EE81CA1006441A4 /* SessionManager.swift */; };
+		1926BACA2EE81CA1006441A4 /* AuthPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAAC2EE81CA1006441A4 /* AuthPlugin.swift */; };
+		1926BACB2EE81CA1006441A4 /* PostDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB12EE81CA1006441A4 /* PostDTO.swift */; };
+		1926BACC2EE81CA1006441A4 /* SplashDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB22EE81CA1006441A4 /* SplashDTO.swift */; };
+		1926BACD2EE81CA1006441A4 /* UserMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB72EE81CA1006441A4 /* UserMapper.swift */; };
+		1926BACE2EE81CA1006441A4 /* DefaultPostRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BABD2EE81CA1006441A4 /* DefaultPostRepository.swift */; };
+		1926BACF2EE81CA1006441A4 /* UserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAC42EE81CA1006441A4 /* UserService.swift */; };
+		1926BAD02EE81CA1006441A4 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAAD2EE81CA1006441A4 /* KeychainHelper.swift */; };
+		1926BAD12EE81CA1006441A4 /* DefaultUserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BABF2EE81CA1006441A4 /* DefaultUserRepository.swift */; };
+		1926BAD22EE81CA1006441A4 /* PostService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAC22EE81CA1006441A4 /* PostService.swift */; };
+		1926BAD32EE81CA1006441A4 /* BaseProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB92EE81CA1006441A4 /* BaseProvider.swift */; };
+		1926BAD42EE81CA1006441A4 /* BaseMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB52EE81CA1006441A4 /* BaseMapper.swift */; };
+		1926BAD52EE81CA1006441A4 /* DefaultSplashRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BABE2EE81CA1006441A4 /* DefaultSplashRepository.swift */; };
+		1926BAD62EE81CA1006441A4 /* BaseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAA52EE81CA1006441A4 /* BaseError.swift */; };
+		1926BAD72EE81CA1006441A4 /* PostMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB62EE81CA1006441A4 /* PostMapper.swift */; };
+		1926BAD82EE81CA1006441A4 /* Server.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAA62EE81CA1006441A4 /* Server.swift */; };
+		1926BADA2EE81CA1006441A4 /* SplashAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAA92EE81CA1006441A4 /* SplashAPI.swift */; };
+		1926BADB2EE81CA1006441A4 /* PostAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAA82EE81CA1006441A4 /* PostAPI.swift */; };
+		1926BADC2EE81CA1006441A4 /* BaseAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAA42EE81CA1006441A4 /* BaseAPI.swift */; };
+		1926BADD2EE81CA1006441A4 /* SplashService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAC32EE81CA1006441A4 /* SplashService.swift */; };
+		1926BADE2EE81CA1006441A4 /* BaseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAB02EE81CA1006441A4 /* BaseDTO.swift */; };
+		1926BADF2EE81CA1006441A4 /* MoyaLoggingPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BABA2EE81CA1006441A4 /* MoyaLoggingPlugin.swift */; };
+		1926BAE22EEAE3CE006441A4 /* ProviderFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAE12EEAE3CE006441A4 /* ProviderFactory.swift */; };
+		1926BAE62EEAE42B006441A4 /* TokenRefresher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAE52EEAE42B006441A4 /* TokenRefresher.swift */; };
+		1926BAE82EEAE4FD006441A4 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAE72EEAE4FD006441A4 /* AuthService.swift */; };
+		1926BAEA2EEAE514006441A4 /* AuthAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAE92EEAE514006441A4 /* AuthAPI.swift */; };
+		1926BAEC2EEAECA3006441A4 /* ServiceFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAEB2EEAECA3006441A4 /* ServiceFactory.swift */; };
+		1926BAEE2EEAECD7006441A4 /* RepositoryFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAED2EEAECD7006441A4 /* RepositoryFactory.swift */; };
+		1926BAF02EF0046B006441A4 /* DefaultNetworkExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAEF2EF0046B006441A4 /* DefaultNetworkExecutor.swift */; };
+		1926BAF22EF158D2006441A4 /* PlainNetworkExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926BAF12EF158D2006441A4 /* PlainNetworkExecutor.swift */; };
 		73E2CFE7B15DA84447EEB8D8 /* Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D92AA65F88824A7589C1FF /* Data.swift */; };
-		87881594D283B899691E07B3 /* ItemDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84DBC86C6ECC4BBDCEB7E2F /* ItemDTO.swift */; };
 		901ACA7B98089AB702ADA830 /* Domain.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06FAA1459D11CCE724C34195 /* Domain.framework */; };
 		B2F8FBFA915F696CCCA4152A /* Alamofire.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3B0D3D8C7049B6856791C1D /* Alamofire.framework */; };
-		BD8ACF62779674C17C90AAB4 /* DefaultUserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DAB1473CE2B6381EF43392C /* DefaultUserRepository.swift */; };
-		CB61B8FBA908BBD9FC9801F3 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859EE84D2E856C2E07DE4D0E /* APIService.swift */; };
-		CC410B971C9B42BE006D82D2 /* UserMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8248820172EB96551928023C /* UserMapper.swift */; };
-		E7BE64495BA28717D4B71BC1 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A5072924214172E5D91050 /* SessionManager.swift */; };
-		F94A245293316813B9043311 /* UserDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -40,19 +62,41 @@
 /* Begin PBXFileReference section */
 		033B57EACF093CA22F91EAB9 /* Data-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Data-Info.plist"; sourceTree = "<group>"; };
 		06FAA1459D11CCE724C34195 /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
+		1926BAA42EE81CA1006441A4 /* BaseAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseAPI.swift; sourceTree = "<group>"; };
+		1926BAA52EE81CA1006441A4 /* BaseError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseError.swift; sourceTree = "<group>"; };
+		1926BAA62EE81CA1006441A4 /* Server.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Server.swift; sourceTree = "<group>"; };
+		1926BAA82EE81CA1006441A4 /* PostAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostAPI.swift; sourceTree = "<group>"; };
+		1926BAA92EE81CA1006441A4 /* SplashAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashAPI.swift; sourceTree = "<group>"; };
+		1926BAAA2EE81CA1006441A4 /* UserAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAPI.swift; sourceTree = "<group>"; };
+		1926BAAC2EE81CA1006441A4 /* AuthPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthPlugin.swift; sourceTree = "<group>"; };
+		1926BAAD2EE81CA1006441A4 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		1926BAAE2EE81CA1006441A4 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		1926BAB02EE81CA1006441A4 /* BaseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseDTO.swift; sourceTree = "<group>"; };
+		1926BAB12EE81CA1006441A4 /* PostDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDTO.swift; sourceTree = "<group>"; };
+		1926BAB22EE81CA1006441A4 /* SplashDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashDTO.swift; sourceTree = "<group>"; };
+		1926BAB32EE81CA1006441A4 /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
+		1926BAB52EE81CA1006441A4 /* BaseMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseMapper.swift; sourceTree = "<group>"; };
+		1926BAB62EE81CA1006441A4 /* PostMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostMapper.swift; sourceTree = "<group>"; };
+		1926BAB72EE81CA1006441A4 /* UserMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserMapper.swift; sourceTree = "<group>"; };
+		1926BAB92EE81CA1006441A4 /* BaseProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseProvider.swift; sourceTree = "<group>"; };
+		1926BABA2EE81CA1006441A4 /* MoyaLoggingPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoyaLoggingPlugin.swift; sourceTree = "<group>"; };
+		1926BABD2EE81CA1006441A4 /* DefaultPostRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPostRepository.swift; sourceTree = "<group>"; };
+		1926BABE2EE81CA1006441A4 /* DefaultSplashRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultSplashRepository.swift; sourceTree = "<group>"; };
+		1926BABF2EE81CA1006441A4 /* DefaultUserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultUserRepository.swift; sourceTree = "<group>"; };
+		1926BAC02EE81CA1006441A4 /* TokenRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenRepository.swift; sourceTree = "<group>"; };
+		1926BAC22EE81CA1006441A4 /* PostService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostService.swift; sourceTree = "<group>"; };
+		1926BAC32EE81CA1006441A4 /* SplashService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashService.swift; sourceTree = "<group>"; };
+		1926BAC42EE81CA1006441A4 /* UserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserService.swift; sourceTree = "<group>"; };
+		1926BAE12EEAE3CE006441A4 /* ProviderFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderFactory.swift; sourceTree = "<group>"; };
+		1926BAE52EEAE42B006441A4 /* TokenRefresher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenRefresher.swift; sourceTree = "<group>"; };
+		1926BAE72EEAE4FD006441A4 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		1926BAE92EEAE514006441A4 /* AuthAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthAPI.swift; sourceTree = "<group>"; };
+		1926BAEB2EEAECA3006441A4 /* ServiceFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceFactory.swift; sourceTree = "<group>"; };
+		1926BAED2EEAECD7006441A4 /* RepositoryFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryFactory.swift; sourceTree = "<group>"; };
+		1926BAEF2EF0046B006441A4 /* DefaultNetworkExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultNetworkExecutor.swift; sourceTree = "<group>"; };
+		1926BAF12EF158D2006441A4 /* PlainNetworkExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlainNetworkExecutor.swift; sourceTree = "<group>"; };
 		4E75197C294DE74F5162FAA7 /* Data.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Data.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		5B53C9B0B8C112B3DBCD346B /* DefaultItemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultItemRepository.swift; sourceTree = "<group>"; };
-		6A390B3A15ED90D5E4C77202 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
-		73C35E4282057B973D6103CB /* APITarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APITarget.swift; sourceTree = "<group>"; };
-		7DAB1473CE2B6381EF43392C /* DefaultUserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultUserRepository.swift; sourceTree = "<group>"; };
-		8248820172EB96551928023C /* UserMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserMapper.swift; sourceTree = "<group>"; };
-		8298B886FD574FDE9C3C214B /* DataDI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataDI.swift; sourceTree = "<group>"; };
-		859EE84D2E856C2E07DE4D0E /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
 		A3B0D3D8C7049B6856791C1D /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		A84DBC86C6ECC4BBDCEB7E2F /* ItemDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDTO.swift; sourceTree = "<group>"; };
-		A8A5072924214172E5D91050 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
-		B0E0F7B6C7FF39816D643423 /* ItemMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemMapper.swift; sourceTree = "<group>"; };
 		D6D92AA65F88824A7589C1FF /* Data.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data.swift; sourceTree = "<group>"; };
 		E38D43CEE696BFEF020903BE /* Moya.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Moya.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -71,6 +115,96 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1926BAA72EE81CA1006441A4 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAA42EE81CA1006441A4 /* BaseAPI.swift */,
+				1926BAA52EE81CA1006441A4 /* BaseError.swift */,
+				1926BAA62EE81CA1006441A4 /* Server.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		1926BAAB2EE81CA1006441A4 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAA72EE81CA1006441A4 /* Base */,
+				1926BAA82EE81CA1006441A4 /* PostAPI.swift */,
+				1926BAA92EE81CA1006441A4 /* SplashAPI.swift */,
+				1926BAAA2EE81CA1006441A4 /* UserAPI.swift */,
+				1926BAE92EEAE514006441A4 /* AuthAPI.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		1926BAAF2EE81CA1006441A4 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAAC2EE81CA1006441A4 /* AuthPlugin.swift */,
+				1926BAAD2EE81CA1006441A4 /* KeychainHelper.swift */,
+				1926BAAE2EE81CA1006441A4 /* SessionManager.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		1926BAB42EE81CA1006441A4 /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAB02EE81CA1006441A4 /* BaseDTO.swift */,
+				1926BAB12EE81CA1006441A4 /* PostDTO.swift */,
+				1926BAB22EE81CA1006441A4 /* SplashDTO.swift */,
+				1926BAB32EE81CA1006441A4 /* UserDTO.swift */,
+			);
+			path = DTO;
+			sourceTree = "<group>";
+		};
+		1926BAB82EE81CA1006441A4 /* Mapper */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAB52EE81CA1006441A4 /* BaseMapper.swift */,
+				1926BAB62EE81CA1006441A4 /* PostMapper.swift */,
+				1926BAB72EE81CA1006441A4 /* UserMapper.swift */,
+			);
+			path = Mapper;
+			sourceTree = "<group>";
+		};
+		1926BABC2EE81CA1006441A4 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAB92EE81CA1006441A4 /* BaseProvider.swift */,
+				1926BABA2EE81CA1006441A4 /* MoyaLoggingPlugin.swift */,
+				1926BAEF2EF0046B006441A4 /* DefaultNetworkExecutor.swift */,
+				1926BAE12EEAE3CE006441A4 /* ProviderFactory.swift */,
+				1926BAED2EEAECD7006441A4 /* RepositoryFactory.swift */,
+				1926BAEB2EEAECA3006441A4 /* ServiceFactory.swift */,
+				1926BAE52EEAE42B006441A4 /* TokenRefresher.swift */,
+				1926BAF12EF158D2006441A4 /* PlainNetworkExecutor.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		1926BAC12EE81CA1006441A4 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				1926BABD2EE81CA1006441A4 /* DefaultPostRepository.swift */,
+				1926BABE2EE81CA1006441A4 /* DefaultSplashRepository.swift */,
+				1926BABF2EE81CA1006441A4 /* DefaultUserRepository.swift */,
+				1926BAC02EE81CA1006441A4 /* TokenRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		1926BAC52EE81CA1006441A4 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				1926BAC22EE81CA1006441A4 /* PostService.swift */,
+				1926BAC32EE81CA1006441A4 /* SplashService.swift */,
+				1926BAC42EE81CA1006441A4 /* UserService.swift */,
+				1926BAE72EEAE4FD006441A4 /* AuthService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
 		20629251A4CAB947CD938921 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -82,57 +216,12 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		25CD373F233BA412817E2DBA /* Auth */ = {
-			isa = PBXGroup;
-			children = (
-				A8A5072924214172E5D91050 /* SessionManager.swift */,
-			);
-			path = Auth;
-			sourceTree = "<group>";
-		};
-		427A51FE78DA24F2EE468914 /* Mappers */ = {
-			isa = PBXGroup;
-			children = (
-				B0E0F7B6C7FF39816D643423 /* ItemMapper.swift */,
-				8248820172EB96551928023C /* UserMapper.swift */,
-			);
-			path = Mappers;
-			sourceTree = "<group>";
-		};
-		647255CD65221C9CD4A43DED /* DTO */ = {
-			isa = PBXGroup;
-			children = (
-				A84DBC86C6ECC4BBDCEB7E2F /* ItemDTO.swift */,
-				13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */,
-			);
-			path = DTO;
-			sourceTree = "<group>";
-		};
 		8A6D38DA6706D1F4DD8A055B = {
 			isa = PBXGroup;
 			children = (
 				EF3121301A12FEB266E0B923 /* Project */,
 				20629251A4CAB947CD938921 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		A3A50A401B1B2DF7DE65AFFA /* RepositoryImpl */ = {
-			isa = PBXGroup;
-			children = (
-				5B53C9B0B8C112B3DBCD346B /* DefaultItemRepository.swift */,
-				7DAB1473CE2B6381EF43392C /* DefaultUserRepository.swift */,
-			);
-			path = RepositoryImpl;
-			sourceTree = "<group>";
-		};
-		A46DA33BCE1E2288153B2AC3 /* Network */ = {
-			isa = PBXGroup;
-			children = (
-				859EE84D2E856C2E07DE4D0E /* APIService.swift */,
-				73C35E4282057B973D6103CB /* APITarget.swift */,
-				6A390B3A15ED90D5E4C77202 /* NetworkError.swift */,
-			);
-			path = Network;
 			sourceTree = "<group>";
 		};
 		AABE3A120DFAA5B30C74694C /* InfoPlists */ = {
@@ -154,13 +243,14 @@
 		C590795A2658F92D49B27E8D /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				25CD373F233BA412817E2DBA /* Auth */,
-				647255CD65221C9CD4A43DED /* DTO */,
-				427A51FE78DA24F2EE468914 /* Mappers */,
-				A46DA33BCE1E2288153B2AC3 /* Network */,
-				A3A50A401B1B2DF7DE65AFFA /* RepositoryImpl */,
+				1926BAAB2EE81CA1006441A4 /* API */,
+				1926BAAF2EE81CA1006441A4 /* Auth */,
+				1926BAB42EE81CA1006441A4 /* DTO */,
+				1926BAB82EE81CA1006441A4 /* Mapper */,
+				1926BABC2EE81CA1006441A4 /* Network */,
+				1926BAC12EE81CA1006441A4 /* Repository */,
+				1926BAC52EE81CA1006441A4 /* Service */,
 				D6D92AA65F88824A7589C1FF /* Data.swift */,
-				8298B886FD574FDE9C3C214B /* DataDI.swift */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -239,18 +329,40 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E7BE64495BA28717D4B71BC1 /* SessionManager.swift in Sources */,
-				87881594D283B899691E07B3 /* ItemDTO.swift in Sources */,
-				F94A245293316813B9043311 /* UserDTO.swift in Sources */,
 				73E2CFE7B15DA84447EEB8D8 /* Data.swift in Sources */,
-				1F3356C5F28FA52BA090653D /* DataDI.swift in Sources */,
-				2231422EA5A9661913C4B809 /* ItemMapper.swift in Sources */,
-				CC410B971C9B42BE006D82D2 /* UserMapper.swift in Sources */,
-				CB61B8FBA908BBD9FC9801F3 /* APIService.swift in Sources */,
-				33213EF0A66DE38EBCE3CE55 /* APITarget.swift in Sources */,
-				5411EB176252E298E4E3D518 /* NetworkError.swift in Sources */,
-				4ECBE031967C5F30F5DE1784 /* DefaultItemRepository.swift in Sources */,
-				BD8ACF62779674C17C90AAB4 /* DefaultUserRepository.swift in Sources */,
+				1926BAEA2EEAE514006441A4 /* AuthAPI.swift in Sources */,
+				1926BAC62EE81CA1006441A4 /* UserDTO.swift in Sources */,
+				1926BAC72EE81CA1006441A4 /* UserAPI.swift in Sources */,
+				1926BAC82EE81CA1006441A4 /* TokenRepository.swift in Sources */,
+				1926BAC92EE81CA1006441A4 /* SessionManager.swift in Sources */,
+				1926BACA2EE81CA1006441A4 /* AuthPlugin.swift in Sources */,
+				1926BACB2EE81CA1006441A4 /* PostDTO.swift in Sources */,
+				1926BACC2EE81CA1006441A4 /* SplashDTO.swift in Sources */,
+				1926BACD2EE81CA1006441A4 /* UserMapper.swift in Sources */,
+				1926BACE2EE81CA1006441A4 /* DefaultPostRepository.swift in Sources */,
+				1926BAEE2EEAECD7006441A4 /* RepositoryFactory.swift in Sources */,
+				1926BAE22EEAE3CE006441A4 /* ProviderFactory.swift in Sources */,
+				1926BAE62EEAE42B006441A4 /* TokenRefresher.swift in Sources */,
+				1926BAF02EF0046B006441A4 /* DefaultNetworkExecutor.swift in Sources */,
+				1926BACF2EE81CA1006441A4 /* UserService.swift in Sources */,
+				1926BAD02EE81CA1006441A4 /* KeychainHelper.swift in Sources */,
+				1926BAD12EE81CA1006441A4 /* DefaultUserRepository.swift in Sources */,
+				1926BAD22EE81CA1006441A4 /* PostService.swift in Sources */,
+				1926BAD32EE81CA1006441A4 /* BaseProvider.swift in Sources */,
+				1926BAD42EE81CA1006441A4 /* BaseMapper.swift in Sources */,
+				1926BAD52EE81CA1006441A4 /* DefaultSplashRepository.swift in Sources */,
+				1926BAD62EE81CA1006441A4 /* BaseError.swift in Sources */,
+				1926BAD72EE81CA1006441A4 /* PostMapper.swift in Sources */,
+				1926BAF22EF158D2006441A4 /* PlainNetworkExecutor.swift in Sources */,
+				1926BAD82EE81CA1006441A4 /* Server.swift in Sources */,
+				1926BAEC2EEAECA3006441A4 /* ServiceFactory.swift in Sources */,
+				1926BADA2EE81CA1006441A4 /* SplashAPI.swift in Sources */,
+				1926BADB2EE81CA1006441A4 /* PostAPI.swift in Sources */,
+				1926BADC2EE81CA1006441A4 /* BaseAPI.swift in Sources */,
+				1926BADD2EE81CA1006441A4 /* SplashService.swift in Sources */,
+				1926BAE82EEAE4FD006441A4 /* AuthService.swift in Sources */,
+				1926BADE2EE81CA1006441A4 /* BaseDTO.swift in Sources */,
+				1926BADF2EE81CA1006441A4 /* MoyaLoggingPlugin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -282,11 +394,7 @@
 					"$(inherited)",
 					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
 				);
-				OTHER_SWIFT_FLAGS = (
-					"$(inherited)",
-					"-Xcc",
-					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
-				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap";
 				PRODUCT_BUNDLE_IDENTIFIER = com.sanghyeon.ribs.Data;
 				PRODUCT_NAME = Data;
 				SDKROOT = iphoneos;
@@ -294,10 +402,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
-					"$(inherited)",
-					DEBUG,
-				);
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
 				SWIFT_COMPILATION_MODE = singlefile;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -385,11 +490,7 @@
 					"$(inherited)",
 					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
 				);
-				OTHER_SWIFT_FLAGS = (
-					"$(inherited)",
-					"-Xcc",
-					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap",
-				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/RxCocoaRuntime/RxCocoaRuntime.modulemap";
 				PRODUCT_BUNDLE_IDENTIFIER = com.sanghyeon.ribs.Data;
 				PRODUCT_NAME = Data;
 				SDKROOT = iphoneos;

@@ -16,7 +16,7 @@ public protocol RootRouting: LaunchRouting {
     func routeToLogout()
 }
 
-final class RootRouter: LaunchRouter<RootInteractor, RootViewController>, RootRouting {
+public final class RootRouter: LaunchRouter<RootInteractor, RootViewController>, RootRouting {
 
     private let splashBuilder: SplashBuildable
     private let loginBuilder: LoginBuildable
@@ -38,7 +38,7 @@ final class RootRouter: LaunchRouter<RootInteractor, RootViewController>, RootRo
         interactor.router = self
     }
     
-    override func didLoad() {
+    public override func didLoad() {
         super.didLoad()
         self.routeToSplash()
     }

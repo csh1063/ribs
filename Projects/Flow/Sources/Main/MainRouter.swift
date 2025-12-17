@@ -9,7 +9,7 @@
 
 import RIBs
 
-protocol MainRouting: ViewableRouting {}
+public protocol MainRouting: ViewableRouting {}
 
 final class MainRouter: ViewableRouter<MainInteractor, MainViewController>, MainRouting {
     override init(interactor: MainInteractor, viewController: MainViewController) {

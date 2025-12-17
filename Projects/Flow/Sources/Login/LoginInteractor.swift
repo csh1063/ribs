@@ -29,11 +29,11 @@ final class LoginInteractor: PresentableInteractor<LoginPresentable>, LoginInter
     weak var router: LoginRouting?
     weak var listener: LoginListener?
 
-    private let loginUseCase: UserUseCase
+    private let useCase: UserUseCase
     private let disposeBag = DisposeBag()
 
-    init(presenter: LoginPresentable, loginUseCase: UserUseCase) {
-        self.loginUseCase = loginUseCase
+    init(presenter: LoginPresentable, useCase: UserUseCase) {
+        self.useCase = useCase
         super.init(presenter: presenter)
         presenter.listener = self
     }
@@ -46,15 +46,13 @@ final class LoginInteractor: PresentableInteractor<LoginPresentable>, LoginInter
         }
         presenter.showLoginError(nil) // clear
 
-        loginUseCase.execute(email: email, password: password)
+        useCase.login(id: email, pw: password)
             .observe(on: MainScheduler.instance)
-            .subscribe(onSuccess: { [weak self] success in
-                if success {
-                    self?.listener?.loginDidSucceed()
-                } else {
-                    self?.presenter.showLoginError("로그인에 실패했습니다. 이메일/비밀번호를 확인하세요.")
-                    self?.listener?.loginDidFail()
-                }
+            .subscribe(onSuccess: { [weak self] user in
+                self?.listener?.loginDidSucceed()
+                
+//                self?.presenter.showLoginError("로그인에 실패했습니다. 이메일/비밀번호를 확인하세요.")
+//                self?.listener?.loginDidFail()
             }, onFailure: { [weak self] error in
                 self?.presenter.showLoginError("네트워크 오류가 발생했습니다.")
                 self?.listener?.loginDidFail()

@@ -13,24 +13,14 @@ public final class SessionManager {
     public static let shared = SessionManager() // 싱글톤 패턴 가능
     private init() {}
 
-    private(set) var token: String? = UserDefaults.standard.string(forKey: "token") {
-        willSet {
-            self.set(newValue ?? "", forK: "token")
-        }
-    }
     private(set) var user: User?
     
-    public func save(token: String) {
-        self.token = token
+    public func set(user: User) {
+        self.user = user
     }
 
     public func clear() {
-        token = nil
         user = nil
-    }
-
-    public var isLoggedIn: Bool {
-        token != nil
     }
     
     private func string(_ k: String) -> String {

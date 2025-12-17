@@ -13,17 +13,44 @@ import Data
 import Flow
 
 final class AppComponent: RootDependency {
+
+    // DI Container Elements
+    let tokenRepository: TokenRepository
+    private let providerFactory: ProviderFactory
+    private let plainExecutor: PlainNetworkExecutor
+
+    // Repositories exposed to RIBs
+    var splashRepository: SplashRepository { repositoryFactory.makeSplashRepository() }
+    var userRepository: UserRepository { repositoryFactory.makeUserRepository() }
+    var postRepository: PostRepository { repositoryFactory.makePostRepository() }
+
+    // MARK: - Lazy properties for circular dependencies
+
+    lazy var tokenRefresher: TokenRefresher = {
+        TokenRefresher(tokenRepository: tokenRepository, authService: authService)
+    }()
+
+    private lazy var authService: AuthService = {
+        AuthService(executor: plainExecutor)
+    }()
+
+    private lazy var executor: DefaultNetworkExecutor = {
+        DefaultNetworkExecutor(
+            providerFactory: providerFactory,
+            tokenRefresher: tokenRefresher)
+    }()
     
-    var userRepository: UserRepository
-    var itemRepository: ItemRepository
-    
-    var service = APIService(stub: false)
-    // 앱 전역에서 필요한 의존성을 제공할 수 있음
-    // 예: API Client, App Config, Analytics
-    
-    // 초기화 시점에서 실제 구현체 생성
+    private lazy var serviceFactory = ServiceFactory(executor: executor)
+    private lazy var repositoryFactory = RepositoryFactory(
+        tokenRepo: tokenRepository,
+        serviceFactory: serviceFactory
+    )
+
+    // MARK: - Initialization
+
     init() {
-        self.userRepository = DefaultUserRepository(apiService: service)
-        self.itemRepository = DefaultItemRepository(apiService: service)
+        self.tokenRepository = DefaultTokenRepository()
+        self.providerFactory = ProviderFactory(tokenRepository: tokenRepository)
+        self.plainExecutor = PlainNetworkExecutor(providerFactory: providerFactory)
     }
 }

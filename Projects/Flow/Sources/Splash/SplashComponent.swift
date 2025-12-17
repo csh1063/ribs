@@ -10,9 +10,9 @@ import RIBs
 import Domain
 
 protocol SplashDependency: Dependency {
-    var authUserUseCase: UserUseCase { get }
+    var splashUseCase: SplashUseCase { get }
 }
 
 final class SplashComponent: Component<SplashDependency>, SplashDependency {
-    var authUserUseCase: UserUseCase { dependency.authUserUseCase }
+    var splashUseCase: SplashUseCase { dependency.splashUseCase }
 }

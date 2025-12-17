@@ -10,9 +10,9 @@ import RIBs
 import Domain
 
 protocol LoginDependency: Dependency {
-    var loginUseCase: UserUseCase { get } // provided by RootComponent
+    var userUseCase: UserUseCase { get } // provided by RootComponent
 }
 
 final class LoginComponent: Component<LoginDependency>, LoginDependency {
-    var loginUseCase: UserUseCase { dependency.loginUseCase }
+    var userUseCase: UserUseCase { dependency.userUseCase }
 }

@@ -8,7 +8,7 @@
 
 import RIBs
 
-protocol LoginRouting: ViewableRouting {}
+public protocol LoginRouting: ViewableRouting {}
 
 final class LoginRouter: ViewableRouter<LoginInteractor, LoginViewController>, LoginRouting {
     override init(interactor: LoginInteractor, viewController: LoginViewController) {

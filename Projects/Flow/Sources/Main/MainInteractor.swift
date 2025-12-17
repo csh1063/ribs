@@ -22,7 +22,7 @@ public protocol MainListener: AnyObject {
 
 protocol MainPresentable: Presentable {
     var listener: MainPresentableListener? { get set }
-    func display(items: [Item])
+    func display(items: [Post])
 }
 
 final class MainInteractor: PresentableInteractor<MainPresentable>, MainInteractable {
@@ -30,15 +30,17 @@ final class MainInteractor: PresentableInteractor<MainPresentable>, MainInteract
     weak var listener: MainListener?
 
     private let userUseCase: UserUseCase
-    private let fetchItemsUseCase: ItemsUseCase
+    private let useCase: PostUseCase
     private let disposeBag = DisposeBag()
+    
+    private var currPage: Int = 0
 
     // search subject to accept search text from view
     private let searchSubject = BehaviorSubject<String?>(value: nil)
 
-    init(presenter: MainPresentable, userUseCase: UserUseCase, fetchItemsUseCase: ItemsUseCase) {
+    init(presenter: MainPresentable, userUseCase: UserUseCase, useCase: PostUseCase) {
         self.userUseCase = userUseCase
-        self.fetchItemsUseCase = fetchItemsUseCase
+        self.useCase = useCase
         super.init(presenter: presenter)
         presenter.listener = self
 
@@ -46,15 +48,18 @@ final class MainInteractor: PresentableInteractor<MainPresentable>, MainInteract
         searchSubject
             .debounce(.milliseconds(300), scheduler: MainScheduler.instance)
             .distinctUntilChanged { ($0 ?? "") == ($1 ?? "") }
-            .flatMapLatest { [weak self] q -> Observable<[Item]> in
-                guard let self = self else { return .just([]) }
-                return self.fetchItemsUseCase.execute(query: q)
-                    .catchAndReturn([Item(id: 0, title: "0", description: "0"),
-                                     Item(id: 1, title: "1", description: "1")]) // on error, return empty
+            .flatMapLatest { [weak self] q -> Observable<PostList> in
+                guard let self = self else {
+                    return .just(PostList(list: [], hasNext: false))
+                }
+                return self.useCase.execute(query: q ?? "", page: currPage)
+                    .catchAndReturn(PostList(list: [], hasNext: false))
+                    .asObservable()
+                    // on error, return empty
             }
             .observe(on: MainScheduler.instance)
-            .subscribe(onNext: { [weak self] items in
-                self?.presenter.display(items: items)
+            .subscribe(onNext: { [weak self] postList in
+                self?.presenter.display(items: postList.list)
             })
             .disposed(by: disposeBag)
     }
@@ -65,8 +70,16 @@ final class MainInteractor: PresentableInteractor<MainPresentable>, MainInteract
     }
     
     func logout() {
-        self.userUseCase.clearUserInfo()
-        self.listener?.mainDidRequestLogout()
+        self.userUseCase.resetSession()
+            .subscribe(
+                onCompleted: { [weak self] in
+                    self?.listener?.mainDidRequestLogout()
+                },
+                onError: { error in
+                    print("에러 발생: \(error)")
+                }
+            )
+            .disposed(by: disposeBag)
     }
 }
 
@@ -79,7 +92,7 @@ extension MainInteractor: MainPresentableListener {
         setSearchText(text)
     }
 
-    func didSelectItem(_ item: Item) {
+    func didSelectItem(_ item: Post) {
         // maybe present detail - not implemented here
     }
 }

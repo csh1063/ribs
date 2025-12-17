@@ -11,11 +11,11 @@ import RIBs
 import Domain
 
 protocol MainDependency: Dependency {
-    var userUserCase: UserUseCase { get }
-    var fetchItemsUseCase: ItemsUseCase { get }
+    var userUseCase: UserUseCase { get }
+    var postUseCase: PostUseCase { get }
 }
 
 final class MainComponent: Component<MainDependency>, MainDependency {
-    var userUserCase: UserUseCase { dependency.userUserCase }
-    var fetchItemsUseCase: ItemsUseCase { dependency.fetchItemsUseCase }
+    var userUseCase: UserUseCase { dependency.userUseCase }
+    var postUseCase: PostUseCase { dependency.postUseCase }
 }

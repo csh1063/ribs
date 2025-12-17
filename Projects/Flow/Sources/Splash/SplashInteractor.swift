@@ -10,11 +10,11 @@ import RIBs
 import RxSwift
 import Domain
 
-protocol SplashBuildable: Buildable {
+public protocol SplashBuildable: Buildable {
     func build(withListener listener: SplashListener) -> SplashRouting
 }
 
-protocol SplashRouting: ViewableRouting {}
+public protocol SplashRouting: ViewableRouting {}
 
 protocol SplashInteractable: Interactable {
     var router: SplashRouting? { get set }
@@ -34,11 +34,11 @@ final class SplashInteractor: PresentableInteractor<SplashPresentable>, SplashIn
     weak var router: SplashRouting?
     weak var listener: SplashListener?
 
-    private let authUserUseCase: UserUseCase
+    private let useCase: SplashUseCase
     private let disposeBag = DisposeBag()
 
-    init(presenter: SplashPresentable, authUserUseCase: UserUseCase) {
-        self.authUserUseCase = authUserUseCase
+    init(presenter: SplashPresentable, useCase: SplashUseCase) {
+        self.useCase = useCase
         super.init(presenter: presenter)
         presenter.listener = self
     }
@@ -52,7 +52,7 @@ final class SplashInteractor: PresentableInteractor<SplashPresentable>, SplashIn
                 Observable<Int>.timer(.seconds(1), scheduler: MainScheduler.instance)
                     .subscribe(onNext: { [weak self] _ in
                         guard let self = self else {return}
-                        self.authUserUseCase.checkLogined()
+                        self.useCase.authCheck()
                             .subscribe(onSuccess: { isLogined in
                                 
                                 self.listener?.splashDidFinish(isLogined: isLogined)

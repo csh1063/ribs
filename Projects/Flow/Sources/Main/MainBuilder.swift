@@ -10,7 +10,7 @@
 import RIBs
 import UIKit
 
-protocol MainBuildable: Buildable {
+public protocol MainBuildable: Buildable {
     func build(withListener listener: MainListener) -> MainRouting
 }
 
@@ -19,8 +19,8 @@ final class MainBuilder: Builder<MainDependency>, MainBuildable {
         let component = MainComponent(dependency: dependency)
         let viewController = MainViewController()
         let interactor = MainInteractor(presenter: viewController,
-                                        userUseCase: component.userUserCase,
-                                        fetchItemsUseCase: component.fetchItemsUseCase)
+                                        userUseCase: component.userUseCase,
+                                        useCase: component.postUseCase)
         interactor.listener = listener
         return MainRouter(interactor: interactor, viewController: viewController)
     }

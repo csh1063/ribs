@@ -9,8 +9,10 @@
 import Foundation
 
 public enum NetworkError: Error {
+    case unauthorized
     case urlError
     case networkFailed(Error)
     case invalidResponse
     case decodingFailed(Error)
+    case unkownedError
 }

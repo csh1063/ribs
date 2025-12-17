@@ -97,7 +97,7 @@ import SnapKit
 
 protocol MainPresentableListener: AnyObject {
     func searchTextChanged(_ text: String?)
-    func didSelectItem(_ item: Item)
+    func didSelectItem(_ item: Post)
     func logoutButtonTapped()
 }
 
@@ -118,7 +118,7 @@ final class MainViewController: UIViewController,
     
     private let button = UIButton(type: .system)
     
-    private var items: [Item] = []
+    private var items: [Post] = []
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -176,7 +176,7 @@ final class MainViewController: UIViewController,
 
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let c = tableView.dequeueReusableCell(withIdentifier: "cell", for: indexPath)
-        c.textLabel?.text = items[indexPath.row].title
+        c.textLabel?.text = items[indexPath.row].author.name
         return c
     }
 
@@ -188,7 +188,7 @@ final class MainViewController: UIViewController,
 
     // MARK: - Public
 
-    func display(items: [Item]) {
+    func display(items: [Post]) {
         self.items = items
         tableView.reloadData()
     }
